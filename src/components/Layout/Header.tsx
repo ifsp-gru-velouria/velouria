@@ -4,7 +4,6 @@ import Link from '../Link';
 
 export default function Header() {
     const items = [
-        ['/', 'Velouria'],
         ['#/', 'Home'],
         ['#/equipe', 'Equipe'],
         ['#/fale-conosco', 'Contato'],
@@ -16,7 +15,7 @@ export default function Header() {
 
     return (
         <StyledHeader>
-            <StyledLink href='/'>Velouria</StyledLink>
+            <StyledLink href='#/'>Velouria</StyledLink>
             <StyledList>
                 {items.map(([href, value], index) => (
                     <li key={index}>
